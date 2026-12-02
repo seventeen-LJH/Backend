@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: springboot-security-demo
+
+app:
+  jwt:
+    # HS256 密钥至少需要 32 字节
+    secret: "my-super-secret-key-for-jwt-signing-2024-demo-0123456789"
+    expiration-ms: 3600000
